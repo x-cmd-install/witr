@@ -1,24 +1,15 @@
-- repo: chocolatey
+- repo: aur
+  srcname: witr
   binname: witr
   visiblename: witr
-  version: 0.3.4
-  origversion: null
-  status: newest
-  summary: Why is this running? Explains the causal chain behind running processes with additional insights.
-- repo: ubuntu_26_04
-  subrepo: resolute/universe
-  srcname: witr
-  binnames:
-    - witr
-  visiblename: witr
-  version: 0.2.4
-  origversion: 0.2.4+ds-1
+  version: 0.3.3
+  origversion: 0.3.3-1
   status: outdated
+  summary: A tool to determine why a process is running.
   maintainers:
-    - team+pkg-go@tracker.debian.org
-    - maytham@debian.org
-  categories:
-    - universe/admin
+    - fzerorubigd@aur
+  licenses:
+    - Apache-2.0
 - repo: altsisyphus
   srcname: witr
   binnames:
@@ -48,18 +39,6 @@
   categories:
     - utils
 - repo: aur
-  srcname: witr
-  binname: witr
-  visiblename: witr
-  version: 0.3.3
-  origversion: 0.3.3-1
-  status: outdated
-  summary: A tool to determine why a process is running.
-  maintainers:
-    - fzerorubigd@aur
-  licenses:
-    - Apache-2.0
-- repo: aur
   srcname: witr-bin
   binname: witr-bin
   visiblename: witr-bin
@@ -71,6 +50,13 @@
     - mopoke@aur
   licenses:
     - Apache-2.0
+- repo: chocolatey
+  binname: witr
+  visiblename: witr
+  version: 0.3.4
+  origversion: null
+  status: newest
+  summary: Why is this running? Explains the causal chain behind running processes with additional insights.
 - repo: debian_14
   subrepo: forky/main
   srcname: witr
@@ -146,9 +132,9 @@
   binnames:
     - witr
   visiblename: witr
-  version: 0.3.1
-  origversion: 0.3.1+ds-1
-  status: outdated
+  version: 0.3.4
+  origversion: 0.3.4+ds-2
+  status: newest
   maintainers:
     - team+pkg-go@tracker.debian.org
     - maytham@debian.org
@@ -253,6 +239,20 @@
     - APL
   categories:
     - extra/network
+- repo: ubuntu_26_04
+  subrepo: resolute/universe
+  srcname: witr
+  binnames:
+    - witr
+  visiblename: witr
+  version: 0.2.4
+  origversion: 0.2.4+ds-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - maytham@debian.org
+  categories:
+    - universe/admin
 - repo: ubuntu_26_10
   subrepo: stonking/universe
   srcname: witr
