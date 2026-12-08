@@ -33,27 +33,27 @@ Total: **340,044** lines of code across **1300** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.4.0` (2026-12-06)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-08
 - **Assets in release**: 26
 
 ## Popularity
 
-- **Stars**: 23,558 · **Forks**: 833 · **Open issues**: 101 · **Contributors**: 45
+- **Stars**: 23,574 · **Forks**: 832 · **Open issues**: 102 · **Contributors**: 45
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 130 · **Open PRs**: 0 · **Closed issues**: 101 · **Open issues**: 0 · **Commits**: 799
+- **Releases**: 23 · **Merged PRs**: 130 · **Open PRs**: 0 · **Closed issues**: 101 · **Open issues**: 1 · **Commits**: 800
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 7 | 0 | 10 | 0 | 140 |
-| last60d | 2026-10-07 | 1 | 10 | 0 | 11 | 0 | 144 |
-| 90d | 2026-09-07 | 2 | 14 | 0 | 14 | 0 | 182 |
-| last180d | 2026-06-09 | 3 | 26 | 0 | 27 | 0 | 273 |
-| 360d | 2025-12-11 | 23 | 130 | 0 | 101 | 0 | 587 |
-| last720d | 2024-12-16 | 23 | 130 | 0 | 101 | 0 | 799 |
+| 30d | 2026-11-08 | 1 | 7 | 0 | 10 | 1 | 141 |
+| last60d | 2026-10-09 | 1 | 10 | 0 | 11 | 1 | 145 |
+| 90d | 2026-09-09 | 2 | 14 | 0 | 14 | 1 | 183 |
+| last180d | 2026-06-11 | 3 | 26 | 0 | 27 | 1 | 274 |
+| 360d | 2025-12-13 | 23 | 130 | 0 | 101 | 1 | 588 |
+| last720d | 2024-12-18 | 23 | 130 | 0 | 101 | 1 | 800 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for witr lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:22:43Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:05:58Z._
