@@ -38,7 +38,7 @@ Total: **340,044** lines of code across **1300** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 23,588 · **Forks**: 831 · **Open issues**: 102 · **Contributors**: 45
+- **Stars**: 23,600 · **Forks**: 831 · **Open issues**: 102 · **Contributors**: 45
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **340,044** lines of code across **1300** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 7 | 0 | 10 | 1 | 141 |
-| last60d | 2026-10-10 | 1 | 10 | 0 | 11 | 1 | 145 |
-| 90d | 2026-09-10 | 2 | 14 | 0 | 14 | 1 | 183 |
-| last180d | 2026-06-12 | 3 | 26 | 0 | 27 | 1 | 274 |
-| 360d | 2025-12-14 | 23 | 130 | 0 | 101 | 1 | 588 |
-| last720d | 2024-12-19 | 23 | 130 | 0 | 101 | 1 | 800 |
+| 30d | 2026-11-10 | 1 | 7 | 0 | 10 | 1 | 141 |
+| last60d | 2026-10-11 | 1 | 10 | 0 | 11 | 1 | 145 |
+| 90d | 2026-09-11 | 2 | 14 | 0 | 14 | 1 | 183 |
+| last180d | 2026-06-13 | 3 | 26 | 0 | 27 | 1 | 274 |
+| 360d | 2025-12-15 | 23 | 130 | 0 | 101 | 1 | 588 |
+| last720d | 2024-12-20 | 23 | 130 | 0 | 101 | 1 | 800 |
 
 ## Release assets
 
@@ -88,7 +88,7 @@ Total: **340,044** lines of code across **1300** files in the top 5 languages.
 
 ## Distribution status
 
-Reported by **25** distros on [repology.org](https://repology.org/project/witr). **5** are ✅ on the latest upstream release, **20** are ⚠️ on an older version.
+Reported by **25** distros on [repology.org](https://repology.org/project/witr). **7** are ✅ on the latest upstream release, **18** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -96,7 +96,7 @@ Reported by **25** distros on [repology.org](https://repology.org/project/witr).
 | Debian 14 | `0.3.4` | ⚠️ outdated |
 | Ubuntu 26.04 LTS | `0.2.4` | ⚠️ outdated |
 | Homebrew | `0.4.0` | ✅ latest |
-| Nix unstable | `0.3.4` | ⚠️ outdated |
+| Nix unstable | `0.4.0` | ✅ latest |
 
 ## Improve this data
 
@@ -107,4 +107,4 @@ Install metadata for witr lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:19:54Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:25:38Z._
