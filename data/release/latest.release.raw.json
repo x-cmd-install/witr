@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2205,
       "digest": "sha256:0190c6f5a404c4b3a4a07be70fbdfbeaa6941747597264d1e88ec9ab8914afcb",
-      "download_count": 416,
+      "download_count": 551,
       "created_at": "2026-12-06T04:31:05Z",
       "updated_at": "2026-12-06T04:31:06Z",
       "browser_download_url": "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/SHA256SUMS"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3614345,
       "digest": "sha256:fdd33c6b1fd8222dd1e33cb321fd29ba6b6f3ac2c31d895ec1e58d9e02831c1c",
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2026-12-06T04:31:04Z",
       "updated_at": "2026-12-06T04:31:04Z",
       "browser_download_url": "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-0.4.0-linux-amd64.apk"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3483404,
       "digest": "sha256:de6a236a2041d18c6b6576eca99ecb6b4497c467300d96e1b4d6b35904feafd7",
-      "download_count": 55,
+      "download_count": 64,
       "created_at": "2026-12-06T04:31:04Z",
       "updated_at": "2026-12-06T04:31:06Z",
       "browser_download_url": "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-0.4.0-linux-amd64.deb"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3274073,
       "digest": "sha256:2029d9ea12ad71f629a9e298a53536cf475b0efc50063083ddf0152ac212b6af",
-      "download_count": 20,
+      "download_count": 21,
       "created_at": "2026-12-06T04:31:04Z",
       "updated_at": "2026-12-06T04:31:04Z",
       "browser_download_url": "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-0.4.0-linux-arm64.apk"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 3167366,
       "digest": "sha256:145cb6db57e1640e80e776084f17701d771b1e062075b3c176c73641a51a56cb",
-      "download_count": 33,
+      "download_count": 36,
       "created_at": "2026-12-06T04:31:05Z",
       "updated_at": "2026-12-06T04:31:06Z",
       "browser_download_url": "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-0.4.0-linux-arm64.deb"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 3563,
       "digest": "sha256:74f414cccabd310c6af92a5ca629f3ca97b510ac6957ea7813898616424502da",
-      "download_count": 87,
+      "download_count": 112,
       "created_at": "2026-12-06T04:31:07Z",
       "updated_at": "2026-12-06T04:31:07Z",
       "browser_download_url": "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-all.1"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 955,
       "digest": "sha256:f1c535d7311e3dbb4b0081e0754ee54d84bc81444bf160515c2ad950bd806f84",
-      "download_count": 88,
+      "download_count": 113,
       "created_at": "2026-12-06T04:31:08Z",
       "updated_at": "2026-12-06T04:31:09Z",
       "browser_download_url": "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-completion-bash.1"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 732,
       "digest": "sha256:8a28ebd44643446c8ce56114f36aa3ea4bb41a3c7cf924162867af0170db1dd3",
-      "download_count": 85,
+      "download_count": 110,
       "created_at": "2026-12-06T04:31:06Z",
       "updated_at": "2026-12-06T04:31:06Z",
       "browser_download_url": "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-completion-fish.1"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 692,
       "digest": "sha256:7ec7fe8229379e9e22f7024b2a9d5debefed6ec5afa6626ca639dfcb72bf61b9",
-      "download_count": 85,
+      "download_count": 110,
       "created_at": "2026-12-06T04:31:06Z",
       "updated_at": "2026-12-06T04:31:06Z",
       "browser_download_url": "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-completion-powershell.1"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 1002,
       "digest": "sha256:b16a7c6bfa96092101b341b020ea70316b8eee9a7b80148028b796ed4f1083b5",
-      "download_count": 85,
+      "download_count": 110,
       "created_at": "2026-12-06T04:31:06Z",
       "updated_at": "2026-12-06T04:31:06Z",
       "browser_download_url": "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-completion-zsh.1"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 584,
       "digest": "sha256:cc009597dc2227a19b5ad9163d592aedcbc07f3724fffdb9b031ca0df7fdbf6d",
-      "download_count": 89,
+      "download_count": 114,
       "created_at": "2026-12-06T04:31:06Z",
       "updated_at": "2026-12-06T04:31:06Z",
       "browser_download_url": "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-completion.1"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 9773088,
       "digest": "sha256:4742f1c5246ab519c2af7549002448554428e16523e2b5ebd117cfb0727f043c",
-      "download_count": 57,
+      "download_count": 64,
       "created_at": "2026-12-06T04:31:02Z",
       "updated_at": "2026-12-06T04:31:03Z",
       "browser_download_url": "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-darwin-amd64"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 9292178,
       "digest": "sha256:362f575218e1c086cc68670c69f5434e11da635807bb7a1a675cc051a878b937",
-      "download_count": 117,
+      "download_count": 135,
       "created_at": "2026-12-06T04:31:01Z",
       "updated_at": "2026-12-06T04:31:02Z",
       "browser_download_url": "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-darwin-arm64"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 9334956,
       "digest": "sha256:6c8a773adee47fe90fefaf1c580a6fe17eb92b90040d657ca98e51b5f83ad7d9",
-      "download_count": 22,
+      "download_count": 25,
       "created_at": "2026-12-06T04:31:01Z",
       "updated_at": "2026-12-06T04:31:02Z",
       "browser_download_url": "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-freebsd-amd64"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 8847532,
       "digest": "sha256:fbe803323894c9dbbc1e6cb4dff03112f759dcec23cb3e4b276e35ce5d5491ac",
-      "download_count": 13,
+      "download_count": 15,
       "created_at": "2026-12-06T04:31:01Z",
       "updated_at": "2026-12-06T04:31:02Z",
       "browser_download_url": "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-freebsd-arm64"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 10203298,
       "digest": "sha256:17edcebf0382ae506caf55804fe0afa24d0e8972ebc72f8eb82c4f2ec69fb93e",
-      "download_count": 1008,
+      "download_count": 1190,
       "created_at": "2026-12-06T04:31:02Z",
       "updated_at": "2026-12-06T04:31:03Z",
       "browser_download_url": "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-linux-amd64"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 9699490,
       "digest": "sha256:cbe0293cbfccae2516ea246411142f59e24a6e301a391e930ebdf63bbd558ade",
-      "download_count": 187,
+      "download_count": 203,
       "created_at": "2026-12-06T04:31:02Z",
       "updated_at": "2026-12-06T04:31:03Z",
       "browser_download_url": "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-linux-arm64"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 3222237,
       "digest": "sha256:f3d3aab9433449c423dac82b9c92a16f3c5be8994a9a1f52a13800dea4ec21c7",
-      "download_count": 692,
+      "download_count": 790,
       "created_at": "2026-12-06T04:31:03Z",
       "updated_at": "2026-12-06T04:31:04Z",
       "browser_download_url": "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-windows-amd64.zip"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 2891051,
       "digest": "sha256:5f125e2bdd488e2b068d4f6e58f8dcfd78eb16772a08078869a169e13b92f5a9",
-      "download_count": 102,
+      "download_count": 115,
       "created_at": "2026-12-06T04:31:03Z",
       "updated_at": "2026-12-06T04:31:03Z",
       "browser_download_url": "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-windows-arm64.zip"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 3347,
       "digest": "sha256:7a42547e8109e33f9212f367a4b1415c660f3ccb13ba9d05b24ff115d04b8c01",
-      "download_count": 624,
+      "download_count": 713,
       "created_at": "2026-12-06T04:31:07Z",
       "updated_at": "2026-12-06T04:31:07Z",
       "browser_download_url": "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr.1"
