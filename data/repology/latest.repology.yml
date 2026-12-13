@@ -1,17 +1,15 @@
-- repo: raspbian_testing
-  subrepo: main
-  srcname: witr
-  binnames:
-    - witr
+- repo: aosc
+  srcname: app-utils/witr
+  binname: witr
   visiblename: witr
-  version: 0.3.4
-  origversion: 0.3.4+ds-2
-  status: outdated
+  version: 0.4.0
+  origversion: null
+  status: newest
+  summary: CLI tool that explains the causal chain behind running processes
   maintainers:
-    - team+pkg-go@tracker.debian.org
-    - maytham@debian.org
+    - fallback-mnt-aosc@repology
   categories:
-    - admin
+    - utils
 - repo: altsisyphus
   srcname: witr
   binnames:
@@ -28,18 +26,6 @@
     - Apache-2.0
   categories:
     - Monitoring
-- repo: aosc
-  srcname: app-utils/witr
-  binname: witr
-  visiblename: witr
-  version: 0.3.3
-  origversion: 0.3.3-2
-  status: outdated
-  summary: CLI tool that explains the causal chain behind running processes
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - utils
 - repo: aur
   srcname: witr
   binname: witr
@@ -117,9 +103,9 @@
   srcname: sysutils/witr
   binname: witr
   visiblename: sysutils/witr
-  version: 0.3.4
-  origversion: 0.3.4_1
-  status: outdated
+  version: 0.4.0
+  origversion: null
+  status: newest
   summary: Witr (why-is-this-running)
   maintainers:
     - gaod@hychen.org
@@ -202,6 +188,20 @@
     - gus+nix@gu5.org
   licenses:
     - Apache-2.0
+- repo: raspbian_testing
+  subrepo: main
+  srcname: witr
+  binnames:
+    - witr
+  visiblename: witr
+  version: 0.3.4
+  origversion: 0.3.4+ds-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - maytham@debian.org
+  categories:
+    - admin
 - repo: rosa_13
   subrepo: contrib/release
   srcname: witr
@@ -230,9 +230,9 @@
 - repo: slackbuilds
   srcname: system/witr
   visiblename: system/witr
-  version: 0.3.4
+  version: 0.4.0
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - rizitis@gmail.com
   categories:
@@ -280,20 +280,6 @@
     - universe/admin
 - repo: ubuntu_27_04
   subrepo: tenacious/universe
-  srcname: witr
-  binnames:
-    - witr
-  visiblename: witr
-  version: 0.3.4
-  origversion: 0.3.4+ds-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - maytham@debian.org
-  categories:
-    - universe/admin
-- repo: ubuntu_27_04_proposed
-  subrepo: tenacious-proposed/universe
   srcname: witr
   binnames:
     - witr
