@@ -33,27 +33,27 @@ Total: **340,044** lines of code across **1300** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.4.0` (2026-12-06)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-14
 - **Assets in release**: 26
 
 ## Popularity
 
-- **Stars**: 23,619 · **Forks**: 831 · **Open issues**: 103 · **Contributors**: 45
+- **Stars**: 23,635 · **Forks**: 832 · **Open issues**: 105 · **Contributors**: 45
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 130 · **Open PRs**: 0 · **Closed issues**: 101 · **Open issues**: 2 · **Commits**: 800
+- **Releases**: 23 · **Merged PRs**: 130 · **Open PRs**: 4 · **Closed issues**: 101 · **Open issues**: 4 · **Commits**: 801
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 7 | 0 | 9 | 2 | 139 |
-| last60d | 2026-10-14 | 1 | 9 | 0 | 11 | 2 | 145 |
-| 90d | 2026-09-14 | 2 | 14 | 0 | 13 | 2 | 183 |
-| last180d | 2026-06-16 | 3 | 26 | 0 | 27 | 2 | 248 |
-| 360d | 2025-12-18 | 23 | 130 | 0 | 101 | 2 | 557 |
-| last720d | 2024-12-23 | 23 | 130 | 0 | 101 | 2 | 800 |
+| 30d | 2026-11-14 | 1 | 7 | 4 | 9 | 4 | 140 |
+| last60d | 2026-10-15 | 1 | 9 | 4 | 11 | 4 | 146 |
+| 90d | 2026-09-15 | 2 | 14 | 4 | 13 | 4 | 184 |
+| last180d | 2026-06-17 | 3 | 26 | 4 | 27 | 4 | 249 |
+| 360d | 2025-12-19 | 23 | 130 | 4 | 101 | 4 | 558 |
+| last720d | 2024-12-24 | 23 | 130 | 4 | 101 | 4 | 801 |
 
 ## Release assets
 
@@ -86,18 +86,6 @@ Total: **340,044** lines of code across **1300** files in the top 5 languages.
 | [witr-windows-arm64.zip](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-windows-arm64.zip) | 2.8 MiB | `native/win/arm64` |
 | [witr.1](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr.1) | 3.3 KiB | `other` |
 
-## Distribution status
-
-Reported by **24** distros on [repology.org](https://repology.org/project/witr). **10** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.3.4` | ⚠️ outdated |
-| Debian 14 | `0.3.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.2.4` | ⚠️ outdated |
-| Homebrew | `0.4.0` | ✅ latest |
-| Nix unstable | `0.4.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for witr lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `witr` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -107,4 +95,4 @@ Install metadata for witr lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:20:08Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:21:30Z._
