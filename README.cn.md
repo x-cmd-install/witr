@@ -38,22 +38,22 @@ x install witr
 
 ## 流行度
 
-- **Star**: 23,717 · **Fork**: 838 · **开放 issue**: 109 · **贡献者**: 46
+- **Star**: 23,725 · **Fork**: 838 · **开放 issue**: 110 · **贡献者**: 46
 
 ## 累计统计
 
-- **发布数**: 23 · **已合并 PR**: 136 · **开放 PR**: 1 · **已关闭 issue**: 102 · **开放 issue**: 7 · **提交数**: 801
+- **发布数**: 23 · **已合并 PR**: 136 · **开放 PR**: 0 · **已关闭 issue**: 102 · **开放 issue**: 8 · **提交数**: 801
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 7 | 1 | 9 | 7 | 132 |
-| last60d | 2026-10-23 | 1 | 15 | 1 | 12 | 7 | 143 |
-| 90d | 2026-09-23 | 2 | 18 | 1 | 14 | 7 | 182 |
-| last180d | 2026-06-25 | 2 | 30 | 1 | 26 | 7 | 225 |
-| 360d | 2025-12-27 | 22 | 127 | 1 | 95 | 7 | 504 |
-| last720d | 2025-01-01 | 23 | 136 | 1 | 102 | 7 | 801 |
+| 30d | 2026-11-23 | 1 | 7 | 0 | 7 | 8 | 132 |
+| last60d | 2026-10-24 | 1 | 14 | 0 | 12 | 8 | 143 |
+| 90d | 2026-09-24 | 2 | 18 | 0 | 14 | 8 | 182 |
+| last180d | 2026-06-26 | 2 | 30 | 0 | 26 | 8 | 225 |
+| 360d | 2025-12-28 | 22 | 121 | 0 | 92 | 8 | 504 |
+| last720d | 2025-01-02 | 23 | 136 | 0 | 102 | 8 | 801 |
 
 ## Release 资产
 
@@ -86,6 +86,18 @@ x install witr
 | [witr-windows-arm64.zip](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-windows-arm64.zip) | 2.8 MiB | `native/win/arm64` |
 | [witr.1](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr.1) | 3.3 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/witr) 上共有 **24** 个发行版报告此项目。**10** 个 ✅ 已是最新上游版本，**14** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.3.4` | ⚠️ outdated |
+| Debian 14 | `0.3.4` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.2.4` | ⚠️ outdated |
+| Homebrew | `0.4.0` | ✅ latest |
+| Nix unstable | `0.4.0` | ✅ latest |
+
 ## 改进这些数据
 
 witr 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `witr` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -95,4 +107,4 @@ witr 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T06:41:07Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T05:58:33Z._
