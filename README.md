@@ -14,15 +14,15 @@ x install witr
 
 ## Code insight
 
-Total: **340,044** lines of code across **1300** files in the top 5 languages.
+Total: **352,393** lines of code across **1407** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 316,589 | 38,965 | 35,496 | 1189 |
-| Json | 8,796 | 0 | 13 | 59 |
+| Go | 328,684 | 41,131 | 36,484 | 1287 |
+| Json | 8,495 | 0 | 13 | 65 |
 | AssemblyGAS | 6,445 | 302 | 1,681 | 33 |
-| JavaScript | 6,010 | 825 | 634 | 15 |
-| Sh | 1,108 | 73 | 61 | 4 |
+| JavaScript | 6,402 | 935 | 678 | 15 |
+| Sh | 1,267 | 113 | 85 | 7 |
 
 ## Source
 
@@ -32,59 +32,72 @@ Total: **340,044** lines of code across **1300** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.4.0` (2026-12-06)
-- **Last commit**: 2026-12-14
-- **Assets in release**: 26
+- **Latest**: `v0.5.0` (2026-12-24)
+- **Last commit**: 2026-12-24
+- **Assets in release**: 39
 
 ## Popularity
 
-- **Stars**: 23,741 · **Forks**: 838 · **Open issues**: 111 · **Contributors**: 46
+- **Stars**: 23,749 · **Forks**: 839 · **Open issues**: 111 · **Contributors**: 48
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 136 · **Open PRs**: 0 · **Closed issues**: 102 · **Open issues**: 9 · **Commits**: 801
+- **Releases**: 24 · **Merged PRs**: 137 · **Open PRs**: 0 · **Closed issues**: 110 · **Open issues**: 1 · **Commits**: 874
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 7 | 0 | 7 | 9 | 132 |
-| last60d | 2026-10-25 | 1 | 14 | 0 | 12 | 9 | 143 |
-| 90d | 2026-09-25 | 2 | 18 | 0 | 14 | 9 | 182 |
-| last180d | 2026-06-27 | 2 | 30 | 0 | 26 | 9 | 225 |
-| 360d | 2025-12-29 | 21 | 114 | 0 | 85 | 9 | 504 |
-| last720d | 2025-01-03 | 23 | 136 | 0 | 102 | 9 | 801 |
+| 30d | 2026-11-25 | 2 | 8 | 0 | 15 | 1 | 200 |
+| last60d | 2026-10-26 | 2 | 15 | 0 | 20 | 1 | 211 |
+| 90d | 2026-09-26 | 3 | 19 | 0 | 22 | 1 | 250 |
+| last180d | 2026-06-28 | 3 | 31 | 0 | 33 | 1 | 293 |
+| 360d | 2025-12-30 | 21 | 107 | 0 | 86 | 1 | 572 |
+| last720d | 2025-01-04 | 24 | 137 | 0 | 110 | 1 | 874 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [SHA256SUMS](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/SHA256SUMS) | 2.2 KiB | `other` |
-| [witr-0.4.0-linux-amd64.apk](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-0.4.0-linux-amd64.apk) | 3.4 MiB | `native/linux/x64` |
-| [witr-0.4.0-linux-amd64.deb](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-0.4.0-linux-amd64.deb) | 3.3 MiB | `native/linux/x64` |
-| [witr-0.4.0-linux-amd64.rpm](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-0.4.0-linux-amd64.rpm) | 3.4 MiB | `native/linux/x64` |
-| [witr-0.4.0-linux-arm64.apk](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-0.4.0-linux-arm64.apk) | 3.1 MiB | `native/linux/arm64` |
-| [witr-0.4.0-linux-arm64.deb](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-0.4.0-linux-arm64.deb) | 3.0 MiB | `native/linux/arm64` |
-| [witr-0.4.0-linux-arm64.rpm](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-0.4.0-linux-arm64.rpm) | 3.1 MiB | `native/linux/arm64` |
-| [witr-0.4.0-linux-loong64.apk](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-0.4.0-linux-loong64.apk) | 3.3 MiB | `other` |
-| [witr-0.4.0-linux-loong64.deb](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-0.4.0-linux-loong64.deb) | 3.2 MiB | `other` |
-| [witr-0.4.0-linux-loong64.rpm](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-0.4.0-linux-loong64.rpm) | 3.3 MiB | `other` |
-| [witr-all.1](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-all.1) | 3.5 KiB | `other` |
-| [witr-completion-bash.1](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-completion-bash.1) | 955 B | `other` |
-| [witr-completion-fish.1](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-completion-fish.1) | 732 B | `other` |
-| [witr-completion-powershell.1](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-completion-powershell.1) | 692 B | `other` |
-| [witr-completion-zsh.1](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-completion-zsh.1) | 1002 B | `other` |
-| [witr-completion.1](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-completion.1) | 584 B | `other` |
-| [witr-darwin-amd64](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-darwin-amd64) | 9.3 MiB | `native/darwin/x64` |
-| [witr-darwin-arm64](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-darwin-arm64) | 8.9 MiB | `native/darwin/arm64` |
-| [witr-freebsd-amd64](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-freebsd-amd64) | 8.9 MiB | `other` |
-| [witr-freebsd-arm64](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-freebsd-arm64) | 8.4 MiB | `other` |
-| [witr-linux-amd64](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-linux-amd64) | 9.7 MiB | `native/linux/x64` |
-| [witr-linux-arm64](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-linux-arm64) | 9.3 MiB | `native/linux/arm64` |
-| [witr-linux-loong64](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-linux-loong64) | 9.9 MiB | `other` |
-| [witr-windows-amd64.zip](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-windows-amd64.zip) | 3.1 MiB | `native/win/x64` |
-| [witr-windows-arm64.zip](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-windows-arm64.zip) | 2.8 MiB | `native/win/arm64` |
-| [witr.1](https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr.1) | 3.3 KiB | `other` |
+| [InRelease](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/InRelease) | 832 B | `other` |
+| [Packages](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/Packages) | 3.1 KiB | `other` |
+| [SHA256SUMS](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/SHA256SUMS) | 2.9 KiB | `other` |
+| [witr-0.5.0-linux-386.apk](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-0.5.0-linux-386.apk) | 3.4 MiB | `other` |
+| [witr-0.5.0-linux-386.deb](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-0.5.0-linux-386.deb) | 3.3 MiB | `other` |
+| [witr-0.5.0-linux-386.rpm](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-0.5.0-linux-386.rpm) | 3.4 MiB | `other` |
+| [witr-0.5.0-linux-amd64.apk](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-0.5.0-linux-amd64.apk) | 3.6 MiB | `native/linux/x64` |
+| [witr-0.5.0-linux-amd64.deb](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-0.5.0-linux-amd64.deb) | 3.5 MiB | `native/linux/x64` |
+| [witr-0.5.0-linux-amd64.rpm](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-0.5.0-linux-amd64.rpm) | 3.6 MiB | `native/linux/x64` |
+| [witr-0.5.0-linux-arm64.apk](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-0.5.0-linux-arm64.apk) | 3.3 MiB | `native/linux/arm64` |
+| [witr-0.5.0-linux-arm64.deb](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-0.5.0-linux-arm64.deb) | 3.2 MiB | `native/linux/arm64` |
+| [witr-0.5.0-linux-arm64.rpm](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-0.5.0-linux-arm64.rpm) | 3.2 MiB | `native/linux/arm64` |
+| [witr-0.5.0-linux-armv6.apk](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-0.5.0-linux-armv6.apk) | 3.4 MiB | `native/linux/arm` |
+| [witr-0.5.0-linux-armv6.deb](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-0.5.0-linux-armv6.deb) | 3.3 MiB | `native/linux/arm` |
+| [witr-0.5.0-linux-armv6.rpm](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-0.5.0-linux-armv6.rpm) | 3.4 MiB | `native/linux/arm` |
+| [witr-0.5.0-linux-loong64.apk](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-0.5.0-linux-loong64.apk) | 3.5 MiB | `other` |
+| [witr-0.5.0-linux-loong64.deb](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-0.5.0-linux-loong64.deb) | 3.3 MiB | `other` |
+| [witr-0.5.0-linux-loong64.rpm](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-0.5.0-linux-loong64.rpm) | 3.4 MiB | `other` |
+| [witr-all.1](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-all.1) | 3.6 KiB | `other` |
+| [witr-completion-bash.1](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-completion-bash.1) | 955 B | `other` |
+| [witr-completion-fish.1](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-completion-fish.1) | 732 B | `other` |
+| [witr-completion-powershell.1](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-completion-powershell.1) | 692 B | `other` |
+| [witr-completion-zsh.1](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-completion-zsh.1) | 1002 B | `other` |
+| [witr-completion.1](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-completion.1) | 584 B | `other` |
+| [witr-darwin-amd64](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-darwin-amd64) | 10.0 MiB | `native/darwin/x64` |
+| [witr-darwin-arm64](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-darwin-arm64) | 9.5 MiB | `native/darwin/arm64` |
+| [witr-freebsd-amd64](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-freebsd-amd64) | 9.7 MiB | `other` |
+| [witr-freebsd-arm64](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-freebsd-arm64) | 9.2 MiB | `other` |
+| [witr-licenses.txt](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-licenses.txt) | 82.3 KiB | `other` |
+| [witr-linux-386](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-linux-386) | 9.5 MiB | `other` |
+| [witr-linux-amd64](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-linux-amd64) | 10.1 MiB | `native/linux/x64` |
+| [witr-linux-arm64](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-linux-arm64) | 9.6 MiB | `native/linux/arm64` |
+| [witr-linux-armv6](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-linux-armv6) | 9.8 MiB | `native/linux/arm` |
+| [witr-linux-loong64](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-linux-loong64) | 10.4 MiB | `other` |
+| [witr-windows-amd64.zip](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-windows-amd64.zip) | 3.1 MiB | `native/win/x64` |
+| [witr-windows-arm64.zip](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-windows-arm64.zip) | 2.8 MiB | `native/win/arm64` |
+| [witr.1](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr.1) | 3.6 KiB | `other` |
+| [witr.asc](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr.asc) | 384 B | `other` |
+| [witr.sources](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr.sources) | 127 B | `other` |
 
 ## Improve this data
 
@@ -95,4 +108,4 @@ Install metadata for witr lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:03:50Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:53:15Z._
