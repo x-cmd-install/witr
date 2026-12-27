@@ -48,12 +48,12 @@ Total: **352,393** lines of code across **1407** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 2 | 8 | 0 | 15 | 1 | 200 |
-| last60d | 2026-10-27 | 2 | 15 | 0 | 20 | 1 | 211 |
-| 90d | 2026-09-27 | 3 | 19 | 0 | 22 | 1 | 250 |
-| last180d | 2026-06-29 | 3 | 31 | 0 | 33 | 1 | 293 |
-| 360d | 2025-12-31 | 20 | 103 | 0 | 81 | 1 | 572 |
-| last720d | 2025-01-05 | 24 | 137 | 0 | 110 | 1 | 874 |
+| 30d | 2026-11-27 | 2 | 8 | 0 | 15 | 1 | 200 |
+| last60d | 2026-10-28 | 2 | 15 | 0 | 20 | 1 | 211 |
+| 90d | 2026-09-28 | 3 | 19 | 0 | 21 | 1 | 250 |
+| last180d | 2026-06-30 | 3 | 31 | 0 | 33 | 1 | 293 |
+| 360d | 2026-01-01 | 18 | 101 | 0 | 79 | 1 | 572 |
+| last720d | 2025-01-06 | 24 | 137 | 0 | 110 | 1 | 874 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for witr lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:46:08Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:35:46Z._
