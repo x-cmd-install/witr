@@ -1,23 +1,11 @@
-- repo: aosc
-  srcname: app-utils/witr
-  binname: witr
-  visiblename: witr
-  version: 0.4.0
-  origversion: null
-  status: newest
-  summary: CLI tool that explains the causal chain behind running processes
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - utils
 - repo: altsisyphus
   srcname: witr
   binnames:
     - witr
     - witr-debuginfo
   visiblename: witr
-  version: 0.4.0
-  origversion: 0.4.0-alt1
+  version: 0.5.0
+  origversion: 0.5.0-alt1
   status: newest
   summary: Why is this running?
   maintainers:
@@ -26,6 +14,18 @@
     - Apache-2.0
   categories:
     - Monitoring
+- repo: aosc
+  srcname: app-utils/witr
+  binname: witr
+  visiblename: witr
+  version: 0.4.0
+  origversion: null
+  status: outdated
+  summary: CLI tool that explains the causal chain behind running processes
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - utils
 - repo: aur
   srcname: witr
   binname: witr
@@ -42,8 +42,8 @@
   srcname: witr-bin
   binname: witr-bin
   visiblename: witr-bin
-  version: 0.4.0
-  origversion: 0.4.0-1
+  version: 0.5.0
+  origversion: 0.5.0-1
   status: newest
   summary: A Linux CLI tool that explains the causal chain behind running processes
   maintainers:
@@ -53,7 +53,7 @@
 - repo: chocolatey
   binname: witr
   visiblename: witr
-  version: 0.4.0
+  version: 0.5.0
   origversion: null
   status: newest
   summary: Why is this running? Explains the causal chain behind running processes with additional insights.
@@ -105,7 +105,7 @@
   visiblename: sysutils/witr
   version: 0.4.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Witr (why-is-this-running)
   maintainers:
     - gaod@hychen.org
@@ -122,7 +122,7 @@
 - repo: homebrew
   srcname: witr
   visiblename: witr
-  version: 0.4.0
+  version: 0.5.0
   origversion: null
   status: newest
   summary: Why is this running?
@@ -180,7 +180,7 @@
 - repo: nix_unstable
   srcname: witr
   visiblename: witr
-  version: 0.4.0
+  version: 0.5.0
   origversion: null
   status: newest
   summary: Command-line tool to find out why processes are running
@@ -222,7 +222,7 @@
   subrepo: main
   binname: witr
   visiblename: witr
-  version: 0.4.0
+  version: 0.5.0
   origversion: null
   status: newest
   licenses:
@@ -232,7 +232,7 @@
   visiblename: system/witr
   version: 0.4.0
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - rizitis@gmail.com
   categories:
@@ -242,7 +242,7 @@
   visiblename: witr
   version: 0.4.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Show why is this process running
   maintainers:
     - rene@exactco.de
@@ -292,3 +292,27 @@
     - maytham@debian.org
   categories:
     - universe/admin
+- repo: vaur
+  srcname: witr
+  binname: witr
+  visiblename: witr
+  version: 0.3.3
+  origversion: 0.3.3-1
+  status: outdated
+  summary: A tool to determine why a process is running.
+  maintainers:
+    - fzerorubigd@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: witr-bin
+  binname: witr-bin
+  visiblename: witr-bin
+  version: 0.5.0
+  origversion: 0.5.0-1
+  status: newest
+  summary: A Linux CLI tool that explains the causal chain behind running processes
+  maintainers:
+    - mopoke@aur
+  licenses:
+    - Apache-2.0
