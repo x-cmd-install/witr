@@ -38,22 +38,22 @@ Total: **352,393** lines of code across **1407** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 23,755 · **Forks**: 840 · **Open issues**: 111 · **Contributors**: 48
+- **Stars**: 23,762 · **Forks**: 840 · **Open issues**: 119 · **Contributors**: 48
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 137 · **Open PRs**: 0 · **Closed issues**: 110 · **Open issues**: 1 · **Commits**: 874
+- **Releases**: 24 · **Merged PRs**: 137 · **Open PRs**: 0 · **Closed issues**: 111 · **Open issues**: 8 · **Commits**: 874
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 2 | 8 | 0 | 15 | 1 | 200 |
-| last60d | 2026-10-28 | 2 | 15 | 0 | 20 | 1 | 211 |
-| 90d | 2026-09-28 | 3 | 19 | 0 | 21 | 1 | 250 |
-| last180d | 2026-06-30 | 3 | 31 | 0 | 33 | 1 | 293 |
-| 360d | 2026-01-01 | 18 | 101 | 0 | 79 | 1 | 572 |
-| last720d | 2025-01-06 | 24 | 137 | 0 | 110 | 1 | 874 |
+| 30d | 2026-11-28 | 2 | 8 | 0 | 16 | 8 | 128 |
+| last60d | 2026-10-29 | 2 | 14 | 0 | 21 | 8 | 210 |
+| 90d | 2026-09-29 | 3 | 19 | 0 | 22 | 8 | 216 |
+| last180d | 2026-07-01 | 3 | 31 | 0 | 34 | 8 | 291 |
+| 360d | 2026-01-02 | 18 | 92 | 0 | 78 | 8 | 478 |
+| last720d | 2025-01-07 | 24 | 137 | 0 | 111 | 8 | 874 |
 
 ## Release assets
 
@@ -99,6 +99,18 @@ Total: **352,393** lines of code across **1407** files in the top 5 languages.
 | [witr.asc](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr.asc) | 384 B | `other` |
 | [witr.sources](https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr.sources) | 127 B | `other` |
 
+## Distribution status
+
+Reported by **26** distros on [repology.org](https://repology.org/project/witr). **7** are ✅ on the latest upstream release, **19** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.3.4` | ⚠️ outdated |
+| Debian 14 | `0.3.4` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.2.4` | ⚠️ outdated |
+| Homebrew | `0.5.0` | ✅ latest |
+| Nix unstable | `0.5.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for witr lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `witr` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -108,4 +120,4 @@ Install metadata for witr lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:35:46Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:10:27Z._
