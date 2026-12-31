@@ -38,22 +38,22 @@ Total: **352,393** lines of code across **1407** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 23,776 · **Forks**: 839 · **Open issues**: 119 · **Contributors**: 48
+- **Stars**: 23,779 · **Forks**: 839 · **Open issues**: 120 · **Contributors**: 48
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 137 · **Open PRs**: 0 · **Closed issues**: 111 · **Open issues**: 8 · **Commits**: 874
+- **Releases**: 24 · **Merged PRs**: 138 · **Open PRs**: 0 · **Closed issues**: 111 · **Open issues**: 9 · **Commits**: 874
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 8 | 0 | 14 | 8 | 128 |
-| last60d | 2026-10-31 | 2 | 14 | 0 | 21 | 8 | 210 |
-| 90d | 2026-10-01 | 3 | 19 | 0 | 22 | 8 | 216 |
-| last180d | 2026-07-03 | 3 | 31 | 0 | 34 | 8 | 291 |
-| 360d | 2026-01-04 | 16 | 78 | 0 | 75 | 8 | 478 |
-| last720d | 2025-01-09 | 24 | 137 | 0 | 111 | 8 | 874 |
+| 30d | 2026-12-01 | 2 | 9 | 0 | 10 | 9 | 128 |
+| last60d | 2026-11-01 | 2 | 15 | 0 | 21 | 9 | 210 |
+| 90d | 2026-10-02 | 3 | 20 | 0 | 22 | 9 | 216 |
+| last180d | 2026-07-04 | 3 | 32 | 0 | 34 | 9 | 291 |
+| 360d | 2026-01-05 | 16 | 75 | 0 | 73 | 9 | 478 |
+| last720d | 2025-01-10 | 24 | 138 | 0 | 111 | 9 | 874 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for witr lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:10:05Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:16:24Z._
