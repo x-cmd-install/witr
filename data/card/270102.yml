@@ -1,0 +1,184 @@
+about:
+  description: "Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI. "
+  license: Apache-2.0
+  homepage: https://pranshuparmar.github.io/witr/
+  head: 5e14844
+  archived: false
+  latestVersion: "v0.6.0"
+  latestRelease: "v0.6.0"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T05:58:08Z
+timeline:
+  created: 2025-12-20
+  lastCommit: 2027-01-01
+  lastVersion: 2027-01-01
+  lastRelease: 2027-01-01
+  lastPrerelease: 
+popularity:
+  star: 23791
+  watcher: 51
+  fork: 841
+  release: 25
+  contributor: 49
+  pullRequest: 174
+  issue: 120
+language:
+  Go: 4176744
+  Shell: 14486
+  PowerShell: 4790
+  Nix: 3716
+  Makefile: 806
+totalBytes: 4200542
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 3
+    mergedPR: 11
+    openPR: 7
+    closedIssue: 10
+    openIssue: 9
+    commit: 199
+  last60d:
+    since: 2026-11-03
+    release: 3
+    mergedPR: 17
+    openPR: 7
+    closedIssue: 21
+    openIssue: 9
+    commit: 281
+  last90d:
+    since: 2026-10-04
+    release: 4
+    mergedPR: 20
+    openPR: 7
+    closedIssue: 21
+    openIssue: 9
+    commit: 287
+  last180d:
+    since: 2026-07-06
+    release: 4
+    mergedPR: 34
+    openPR: 7
+    closedIssue: 34
+    openIssue: 9
+    commit: 362
+  last360d:
+    since: 2026-01-07
+    release: 16
+    mergedPR: 72
+    openPR: 7
+    closedIssue: 72
+    openIssue: 9
+    commit: 549
+  last720d:
+    since: 2025-01-12
+    release: 25
+    mergedPR: 140
+    openPR: 7
+    closedIssue: 111
+    openIssue: 9
+    commit: 948
+total:
+  release: 25
+  mergedPR: 140
+  openPR: 7
+  closedIssue: 111
+  openIssue: 9
+  commit: 948
+---
+path: /home/runner/.x-repo/github.com/pranshuparmar/witr
+collectedAt: 2027-01-02T05:58:11Z
+loc:
+  Go:
+    code: 366462
+    comments: 45732
+    blanks: 39174
+    files: 1485
+  Json:
+    code: 18994
+    comments: 0
+    blanks: 13
+    files: 111
+  JavaScript:
+    code: 8588
+    comments: 1233
+    blanks: 910
+    files: 20
+  AssemblyGAS:
+    code: 6445
+    comments: 302
+    blanks: 1681
+    files: 33
+  Sh:
+    code: 1281
+    comments: 118
+    blanks: 87
+    files: 7
+  Css:
+    code: 648
+    comments: 102
+    blanks: 40
+    files: 1
+  Html:
+    code: 157
+    comments: 2
+    blanks: 7
+    files: 1
+  PowerShell:
+    code: 105
+    comments: 14
+    blanks: 13
+    files: 1
+  Bash:
+    code: 76
+    comments: 8
+    blanks: 13
+    files: 2
+  Nix:
+    code: 66
+    comments: 36
+    blanks: 2
+    files: 1
+  Yaml:
+    code: 50
+    comments: 2
+    blanks: 10
+    files: 2
+  Makefile:
+    code: 47
+    comments: 2
+    blanks: 20
+    files: 2
+  Svg:
+    code: 47
+    comments: 0
+    blanks: 0
+    files: 5
+  C:
+    code: 28
+    comments: 6
+    blanks: 10
+    files: 1
+  Python:
+    code: 15
+    comments: 6
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 10177
+    blanks: 4585
+    files: 68
+  Text:
+    code: 0
+    comments: 2250
+    blanks: 502
+    files: 208
+total:
+  code: 405250
+  comments: 60574
+  blanks: 47375
+  files: 1949
+---
+
+---
